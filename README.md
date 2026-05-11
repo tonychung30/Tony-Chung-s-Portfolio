@@ -9,3 +9,5 @@ LinkedIn: https://www.linkedin.com/in/tony-chung30/
 
 
 # Projects
+
+Here are some projects
